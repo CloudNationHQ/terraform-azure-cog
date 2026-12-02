@@ -119,7 +119,7 @@ object({
       dynamic_throttling_enabled = optional(bool)
       rai_policy_name            = optional(string)
       spillover_deployment_name  = optional(string)
-      version_upgrade_option     = optional(string) # provider default: OnceNewDefaultVersionAvailable
+      version_upgrade_option     = optional(string)
       model = object({
         format  = string
         name    = string
